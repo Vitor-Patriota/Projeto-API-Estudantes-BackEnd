@@ -1,10 +1,10 @@
 import mongoose from "mongoose";
 
 const StudentSchema = new mongoose.Schema({
-  nome: String,
+  name: String,
   matricula: String,
   curso: String,
-  status: String
+  situacao: String
 });
 
 export default mongoose.model("Student", StudentSchema);
